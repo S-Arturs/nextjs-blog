@@ -6,11 +6,15 @@
     "start": "next start"
   },
   "dependencies": {
-    "next": "latest",
-    "react": "latest",
-    "react-dom": "latest"
+    "date-fns": "^2.30.0",
+    "gray-matter": "^4.0.3",
+    "next": "^12.3.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remark": "^15.0.1",
+    "remark-html": "^16.0.1"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=14"
   }
 }
